@@ -1,0 +1,7 @@
+source_file,supplier_name,certificate_id,jurisdiction,exemption_type,issue_date,expiry_date,verified,status,issues
+cert_001.txt,Acme Industrial Supplies LLC,CERT-2026-001,CA,Resale,2026-01-15,2028-01-14,True,ok,
+cert_002.txt,Northwind Components Inc,CERT-2026-002,TX,Manufacturing,2026-03-01,2027-02-28,True,ok,
+cert_003.txt,BluePeak Logistics Group,CERT-2025-114,NY,Resale,2025-06-10,2026-06-09,True,needs_review,expired
+cert_004.txt,Harbor Medical Devices Co,CERT-2026-047,WA,Medical Equipment,2026-02-20,2029-02-19,True,ok,
+cert_005.txt,Summit Packaging Ltd,CERT-2026-089,IL,Resale,2026-05-05,2028-05-04,False,needs_review,not_verified
+cert_006.txt,Cedar Valley Foods Inc,CERT-2026-102,OH,Agricultural,2026-07-01,2027-06-30,True,ok,

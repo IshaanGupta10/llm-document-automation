@@ -1,0 +1,78 @@
+[
+  {
+    "source_file": "cert_001.txt",
+    "supplier_name": "Acme Industrial Supplies LLC",
+    "certificate_id": "CERT-2026-001",
+    "jurisdiction": "CA",
+    "exemption_type": "Resale",
+    "issue_date": "2026-01-15",
+    "expiry_date": "2028-01-14",
+    "verified": true,
+    "status": "ok",
+    "issues": []
+  },
+  {
+    "source_file": "cert_002.txt",
+    "supplier_name": "Northwind Components Inc",
+    "certificate_id": "CERT-2026-002",
+    "jurisdiction": "TX",
+    "exemption_type": "Manufacturing",
+    "issue_date": "2026-03-01",
+    "expiry_date": "2027-02-28",
+    "verified": true,
+    "status": "ok",
+    "issues": []
+  },
+  {
+    "source_file": "cert_003.txt",
+    "supplier_name": "BluePeak Logistics Group",
+    "certificate_id": "CERT-2025-114",
+    "jurisdiction": "NY",
+    "exemption_type": "Resale",
+    "issue_date": "2025-06-10",
+    "expiry_date": "2026-06-09",
+    "verified": true,
+    "status": "needs_review",
+    "issues": [
+      "expired"
+    ]
+  },
+  {
+    "source_file": "cert_004.txt",
+    "supplier_name": "Harbor Medical Devices Co",
+    "certificate_id": "CERT-2026-047",
+    "jurisdiction": "WA",
+    "exemption_type": "Medical Equipment",
+    "issue_date": "2026-02-20",
+    "expiry_date": "2029-02-19",
+    "verified": true,
+    "status": "ok",
+    "issues": []
+  },
+  {
+    "source_file": "cert_005.txt",
+    "supplier_name": "Summit Packaging Ltd",
+    "certificate_id": "CERT-2026-089",
+    "jurisdiction": "IL",
+    "exemption_type": "Resale",
+    "issue_date": "2026-05-05",
+    "expiry_date": "2028-05-04",
+    "verified": false,
+    "status": "needs_review",
+    "issues": [
+      "not_verified"
+    ]
+  },
+  {
+    "source_file": "cert_006.txt",
+    "supplier_name": "Cedar Valley Foods Inc",
+    "certificate_id": "CERT-2026-102",
+    "jurisdiction": "OH",
+    "exemption_type": "Agricultural",
+    "issue_date": "2026-07-01",
+    "expiry_date": "2027-06-30",
+    "verified": true,
+    "status": "ok",
+    "issues": []
+  }
+]

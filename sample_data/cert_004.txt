@@ -1,0 +1,12 @@
+SUPPLIER TAX EXEMPTION CERTIFICATE (SYNTHETIC SAMPLE)
+
+Supplier Name: Harbor Medical Devices Co
+Certificate ID: CERT-2026-047
+Jurisdiction: WA
+Exemption Type: Medical Equipment
+Issue Date: 2026-02-20
+Expiry Date: 2029-02-19
+Verified: Yes
+
+This is a synthetic document generated for a personal project.
+It does not represent any real company or certificate.

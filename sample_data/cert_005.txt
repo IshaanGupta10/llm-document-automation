@@ -1,0 +1,12 @@
+SUPPLIER TAX EXEMPTION CERTIFICATE (SYNTHETIC SAMPLE)
+
+Supplier Name: Summit Packaging Ltd
+Certificate ID: CERT-2026-089
+Jurisdiction: IL
+Exemption Type: Resale
+Issue Date: 2026-05-05
+Expiry Date: 2028-05-04
+Verified: No
+
+This is a synthetic document generated for a personal project.
+It does not represent any real company or certificate.

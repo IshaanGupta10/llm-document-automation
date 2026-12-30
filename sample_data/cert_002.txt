@@ -1,0 +1,12 @@
+SUPPLIER TAX EXEMPTION CERTIFICATE (SYNTHETIC SAMPLE)
+
+Supplier Name: Northwind Components Inc
+Certificate ID: CERT-2026-002
+Jurisdiction: TX
+Exemption Type: Manufacturing
+Issue Date: 2026-03-01
+Expiry Date: 2027-02-28
+Verified: Yes
+
+This is a synthetic document generated for a personal project.
+It does not represent any real company or certificate.

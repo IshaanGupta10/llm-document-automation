@@ -1,0 +1,12 @@
+SUPPLIER TAX EXEMPTION CERTIFICATE (SYNTHETIC SAMPLE)
+
+Supplier Name: Acme Industrial Supplies LLC
+Certificate ID: CERT-2026-001
+Jurisdiction: CA
+Exemption Type: Resale
+Issue Date: 2026-01-15
+Expiry Date: 2028-01-14
+Verified: Yes
+
+This is a synthetic document generated for a personal project.
+It does not represent any real company or certificate.

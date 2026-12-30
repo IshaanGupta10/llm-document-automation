@@ -1,0 +1,12 @@
+SUPPLIER TAX EXEMPTION CERTIFICATE (SYNTHETIC SAMPLE)
+
+Supplier Name: Cedar Valley Foods Inc
+Certificate ID: CERT-2026-102
+Jurisdiction: OH
+Exemption Type: Agricultural
+Issue Date: 2026-07-01
+Expiry Date: 2027-06-30
+Verified: Yes
+
+This is a synthetic document generated for a personal project.
+It does not represent any real company or certificate.
